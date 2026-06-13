@@ -1,0 +1,38 @@
+#kwars
+'''def check(**a):
+    print(a)
+    print(type(a))
+check()
+details={"idnos":[10,20,30],
+         "names":["pooja","ravali","appu"],
+         "status":["p","a","p"]}
+check(**details)'''
+
+def check(**a):
+    print(a)
+    print(type(a))
+    for i in a:
+        print(i)
+    for i in a.keys():
+        print(i)
+    for i in a:
+        print(a[i])
+    for i in a.values():
+        print(i)
+    for i in a:
+        print(i,a[i])
+    for i in a.items():
+        print(i)
+check()
+details={"idnos":[10,20,30],
+         "names":["pooja","ravali","appu"],
+         "status":["p","a","p"]}
+check(**details)
+
+
+
+
+#railway ticket
+raiwayticket()
+gender
+  
